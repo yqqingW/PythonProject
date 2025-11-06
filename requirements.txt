@@ -1,0 +1,9 @@
+torch>=2.0
+torchvision
+transformers>=4.30.0
+datasets>=2.10.0
+sentencepiece
+numpy
+tqdm
+matplotlib
+tensorboard
